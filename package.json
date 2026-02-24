@@ -1,0 +1,18 @@
+{
+  "name": "appium-demo",
+  "version": "1.0.0",
+  "description": "A description of my JavaScript project",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+
+  },
+  "author": "Mobile Team",
+  "license": "MIT",
+  "dependencies": {
+    "webdriverio": "^8.27.0"
+  },
+  "devDependencies": {
+    "@axe-devtools/puppeteer": "^4.8.2"
+  }
+}
